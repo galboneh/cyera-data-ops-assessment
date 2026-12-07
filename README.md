@@ -74,7 +74,7 @@ py src/run_prompts.py sample_prompt.txt           data/test.csv results/test_old
 py src/run_prompts.py prompts/improved_prompt.txt data/test.csv results/test_new_prompt.csv
 ```
 
-`run_prompts.py` needs an OpenAI API key in the environment variable `OPENAI_API_KEY` (never in the code). It takes a few minutes and costs a few cents. If it stops in the middle, run the same command again and it continues from where it stopped. (On macOS/Linux, use `python` instead of `py`.)
+`run_prompts.py` needs an OpenAI API key in the environment variable `OPENAI_API_KEY`. If it stops in the middle, run the same command again and it continues from where it stopped. (On macOS/Linux, use `python` instead of `py`.)
 
 ## Assumptions
 
