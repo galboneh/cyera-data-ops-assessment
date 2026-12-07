@@ -8,13 +8,13 @@ Nothing needs to be run to read the work. Open these files in this order:
 
 | What the assignment asked for | File |
 |---|---|
-| Summary for stakeholders (Part 3) | `SUMMARY.pdf` (one page) |
-| Analysis of the errors (Part 1) | `notebooks/01_error_analysis.html` |
-| Improved prompt and proof that it works (Part 2) | `notebooks/02_prompt_evaluation.html` |
+| Summary for stakeholders (Part 3) | `SUMMARY.md` (one page) |
+| Analysis of the errors (Part 1) | `notebooks/01_error_analysis.ipynb` |
+| Improved prompt and proof that it works (Part 2) | `notebooks/02_prompt_evaluation.ipynb` |
 | The improved prompt itself | `prompts/improved_prompt.txt` (the original is `sample_prompt.txt`) |
 | How to run, assumptions, use of AI | this file |
 
-The `.html` files are the notebooks with all their outputs and charts, and open in any browser. The `.ipynb` files next to them are the same notebooks, to run.
+GitHub shows the notebooks with all their outputs and charts, so they can be read without running them.
 
 ## Results in short
 
@@ -31,11 +31,11 @@ Both prompts were run on the same model (`gpt-4.1-mini`), on all 569 unique text
 
 ```
 README.md                      this file
-SUMMARY.pdf / SUMMARY.md       Part 3, the one-page summary (same text)
+SUMMARY.md                     Part 3, the one-page summary
 
 notebooks/
-  01_error_analysis            Part 1 (.html to read, .ipynb to run)
-  02_prompt_evaluation         Part 2 (.html to read, .ipynb to run)
+  01_error_analysis.ipynb      Part 1
+  02_prompt_evaluation.ipynb   Part 2
 
 prompts/improved_prompt.txt    the new prompt
 sample_prompt.txt              the original prompt

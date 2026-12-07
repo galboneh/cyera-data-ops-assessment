@@ -8,3 +8,7 @@ dataOpsAnalyst.pdf
 # Temporary files
 .ipynb_checkpoints/
 __pycache__/
+
+# Copies for a ZIP submission (GitHub shows the .md and .ipynb files directly)
+SUMMARY.pdf
+notebooks/*.html
