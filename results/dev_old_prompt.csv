@@ -1,0 +1,399 @@
+text_sample,predicted_label,true_label,confidence_score,model_label
+901-23-4569,SSN,SSN,0.97,SSN
+124 Elmcrest Lane,Address,Address,0.87,Address
+Gerald Bennett,Name,Name,0.91,Name
+78-9012345,Tax ID,Tax ID,0.86,Tax ID
+3530-1113-3330-0001,Credit Card,Credit Card,0.99,Credit Card
+evelyn_collins@email.net,Email,Email,0.96,Email
+virginia_young@domain.com,Email,Email,0.97,Email
+6011-0000-0000-0012,Credit Card,Credit Card,0.98,Credit Card
++254 20 234 5678,Phone Number,Phone Number,0.78,Phone Number
+23-4567802,Tax ID,Tax ID,0.86,Tax ID
+345-67-8901,SSN,SSN,0.97,SSN
+5425-2334-3010-9903,Credit Card,Credit Card,0.98,Credit Card
+Aaron Richardson,Name,Name,0.91,Name
+902 Birchmont Avenue,Address,Address,0.86,Address
+890-12-3458,SSN,SSN,0.98,SSN
+4012-0000-3333-0026,Credit Card,Credit Card,0.99,Credit Card
+901-23-4568,SSN,SSN,0.97,SSN
+Andrew Phillips,Name,Name,0.92,Name
+5550123456,Phone Number,Phone Number,0.87,Phone Number
+nat_admin,None,None,0.49,None
++33 1 42 68 53 00,Phone Number,Phone Number,0.79,Phone Number
+maria_lopez@service.net,Email,Email,0.96,Email
+Brian Wright,Name,Name,0.9,Name
+Willie Reed,Name,Name,0.9,Name
+lisa.anderson@mail.com,Email,Email,0.96,Email
+zones@,Email,None,0.61,None
+monitoring_user,None,None,0.5,None
+Roger Sanders,Name,Name,0.9,Name
+680 Willowhill Avenue,Address,Address,0.88,Address
+dorothy.young@domain.com,Email,Email,0.97,Email
+acl_admin,None,None,0.5,None
+katrina_simmons@email.net,Email,Email,0.96,Email
+901-23-4570,SSN,SSN,0.97,SSN
+Paul Evans,Name,Name,0.91,Name
++39 06 1234 5678,Phone Number,Phone Number,0.78,Phone Number
+contact@,Email,None,0.59,None
+lisa_marie@company.com,Email,Email,0.95,Email
+Ronald Adams,Name,Name,0.92,Name
+555.901.2345,Phone Number,Phone Number,0.89,Phone Number
+12-3456784,Tax ID,Tax ID,0.85,Tax ID
+(555) 345-6789,Phone Number,Phone Number,0.93,Phone Number
+6331-1019-9999-0018,Credit Card,Credit Card,0.98,Credit Card
+Lawrence Barnes,Name,Name,0.92,Name
++966 1 345 6789,Phone Number,Phone Number,0.79,Phone Number
++973 1 234 567,Phone Number,Phone Number,0.76,Phone Number
+89-0123459,Tax ID,Tax ID,0.84,Tax ID
++94 11 456 7890,Phone Number,Phone Number,0.77,Phone Number
++880 2 345 6789,Phone Number,Phone Number,0.76,Phone Number
++62 21 345 6789,Phone Number,Phone Number,0.79,Phone Number
+routing@company,Email,None,0.62,Email
+test@test,Email,None,0.61,None
+operations@,Email,None,0.6,None
++91 11 1234 5678,Phone Number,Phone Number,0.76,Phone Number
+remote_access@,Email,None,0.61,None
+infrastructure_user,None,None,0.49,None
+789-01-2349,SSN,SSN,0.97,SSN
+45-6789013,Tax ID,Tax ID,0.84,Tax ID
+bastion_host_user,None,None,0.49,None
+89-0123460,Tax ID,Tax ID,0.85,Tax ID
+124 Oakmont Lane,Address,Address,0.86,Address
+iptables_user,None,None,0.51,None
+wan@,Email,None,0.61,None
+Arthur Gray,Name,Name,0.9,Name
++62 21 1234 5678,Phone Number,Phone Number,0.78,Phone Number
+147 Birch Court,Address,Address,0.88,Address
+01-2345681,Tax ID,Tax ID,0.86,Tax ID
+file_system_admin,None,None,0.51,None
+67-8901236,Tax ID,Tax ID,0.84,Tax ID
+567-89-0123,SSN,SSN,0.97,SSN
+12-3456781,Tax ID,Tax ID,0.85,Tax ID
+compute_admin,None,None,0.5,None
++233 30 123 4567,Phone Number,Phone Number,0.76,Phone Number
+987 Cedar Lane,Address,Address,0.86,Address
+(555) 123-4567,Phone Number,Phone Number,0.94,Phone Number
++92 21 345 6789,Phone Number,Phone Number,0.78,Phone Number
+kimberly.baker@email.net,Email,Email,0.96,Email
+jane_doe@company.com,Email,Email,0.96,Email
+90-1234569,Tax ID,Tax ID,0.84,Tax ID
+Johnny Jenkins,Name,Name,0.91,Name
+service_account,None,None,0.49,None
+12-3456783,Tax ID,Tax ID,0.84,Tax ID
+phyllis_stewart@service.com,Email,Email,0.97,Email
+34-5678903,Tax ID,Tax ID,0.84,Tax ID
+23-4567805,Tax ID,Tax ID,0.86,Tax ID
+4539-1488-0343-6469,Credit Card,Credit Card,0.99,Credit Card
+orders@,Email,None,0.59,None
+123-45-6782,SSN,SSN,0.97,SSN
+tech@,Email,None,0.62,None
+1234567,Phone Number,None,0.63,None
+555-3456,Phone Number,None,0.67,Phone Number
+5105-1051-0510-5101,Credit Card,Credit Card,0.99,Credit Card
+sales@,Email,None,0.6,None
+5105-1051-0510-5103,Credit Card,Credit Card,0.98,Credit Card
+555-5678,Phone Number,None,0.65,Phone Number
+98-7654321,Tax ID,SSN,0.79,Tax ID
+2223-0000-4840-0010,Credit Card,Credit Card,0.98,Credit Card
++966 1 456 7890,Phone Number,Phone Number,0.77,Phone Number
+encryption@,Email,None,0.6,None
+555.456.7890,Phone Number,Phone Number,0.88,Phone Number
+postmaster@company,Email,None,0.62,Email
+(555) 567-8901,Phone Number,Phone Number,0.93,Phone Number
+555-0123,Phone Number,None,0.67,Phone Number
++965 2 234 5678,Phone Number,Phone Number,0.79,Phone Number
++60 3 1234 5678,Phone Number,Phone Number,0.77,Phone Number
+579 Elmridge Drive,Address,Address,0.86,Address
+emily_johnson@service.com,Email,Email,0.96,Email
+234-56-7801,SSN,SSN,0.98,SSN
++60 3 234 5678,Phone Number,Phone Number,0.76,Phone Number
++7 495 123-45-67,Phone Number,Phone Number,0.78,Phone Number
++251 11 234 5678,Phone Number,Phone Number,0.76,Phone Number
+713 Elmridge Court,Address,Address,0.86,Address
++94 11 234 5678,Phone Number,Phone Number,0.78,Phone Number
+(555) 234-5678,Phone Number,Phone Number,0.92,Phone Number
+3714-496353-98432,Credit Card,Credit Card,0.98,None
+Kenneth Stewart,Name,Name,0.91,Name
+user123,Email,None,0.54,None
+carol.mitchell@mail.com,Email,Email,0.96,Email
+engineering@company,Email,None,0.61,Email
+john.doe@example.com,Email,Email,0.98,Email
+01-2345678,Tax ID,Tax ID,0.86,Tax ID
+5610-5910-8101-8250,Credit Card,Credit Card,0.99,Credit Card
+012-34-5679,SSN,SSN,0.98,SSN
+tunneling@company,Email,None,0.58,Email
+Gary Howard,Name,Name,0.92,Name
+donna.nelson@domain.org,Email,Email,0.97,Email
++965 2 345 6789,Phone Number,Phone Number,0.78,Phone Number
+(555) 678-9012,Phone Number,Phone Number,0.92,Phone Number
+135 Ashwood Lane,Address,Address,0.88,Address
+security_team@,Email,None,0.62,None
+temp_user,None,None,0.48,Name
+45-6789015,Tax ID,Tax ID,0.86,Tax ID
+diana_perry@email.com,Email,Email,0.96,Email
+firewall@,Email,None,0.61,None
+4485-3647-3952-7355,Credit Card,Credit Card,0.99,Credit Card
+5551234567,Phone Number,Phone Number,0.86,Phone Number
+trial_user,None,None,0.51,None
+employee_id_12345,None,None,0.48,None
+89-0123457,Tax ID,Tax ID,0.85,Tax ID
+789-01-2348,SSN,SSN,0.97,SSN
+56-7890128,Tax ID,Tax ID,0.86,Tax ID
+369 Spruce Street,Address,Address,0.86,Address
+234-56-7804,SSN,SSN,0.98,SSN
+Albert Peterson,Name,Name,0.91,Name
+555.890.1234,Phone Number,Phone Number,0.88,Phone Number
+678-90-1234,SSN,SSN,0.98,SSN
+789-01-2346,SSN,SSN,0.97,SSN
+6011-0000-0000-0013,Credit Card,Credit Card,0.98,Credit Card
+api_user,None,None,0.48,None
+barbara.hernandez@email.net,Email,Email,0.96,Email
+platform_admin,None,None,0.5,None
++254 20 123 4567,Phone Number,Phone Number,0.76,Phone Number
+34-5678905,Tax ID,Tax ID,0.86,Tax ID
++81 3-1234-5678,Phone Number,Phone Number,0.78,Phone Number
+5610-5910-8101-8253,Credit Card,Credit Card,0.99,Credit Card
+456-78-9015,SSN,SSN,0.98,SSN
+info@company,Email,None,0.62,None
+ca@company,Email,None,0.59,None
+67-8901237,Tax ID,Tax ID,0.85,Tax ID
+568 Willowcrest Drive,Address,Address,0.88,Address
+angela_martinez@mail.com,Email,Email,0.97,Email
+6011-0000-0000-0015,Credit Card,Credit Card,0.98,Credit Card
+6011-0000-0000-0014,Credit Card,Credit Card,0.99,Credit Card
+Jennifer Davis,Name,Name,0.9,Name
++233 30 234 5678,Phone Number,Phone Number,0.77,Phone Number
+234-56-7890,SSN,SSN,0.98,SSN
+890-12-3461,SSN,SSN,0.98,SSN
+julie_adams@domain.org,Email,Email,0.97,Email
+test_account,None,None,0.49,None
+789-01-2350,SSN,SSN,0.97,SSN
+team@company,Email,None,0.61,Email
+555.012.3456,Phone Number,Phone Number,0.88,Phone Number
++971 4 234 5678,Phone Number,Phone Number,0.76,Phone Number
+4485-3647-3952-7353,Credit Card,Credit Card,0.99,Credit Card
+deborah_clark@email.net,Email,Email,0.97,Email
+load_balancer_user,None,None,0.48,None
+webmaster@,Email,None,0.6,None
+Nancy Thomas,Name,Name,0.9,Name
+Adam Cox,Name,Name,0.92,Name
++52 55 1234 5678,Phone Number,Phone Number,0.77,Phone Number
+4539-1488-0343-6468,Credit Card,Credit Card,0.98,Credit Card
+555.567.8901,Phone Number,Phone Number,0.89,Phone Number
+frances_mitchell@service.net,Email,Email,0.97,Email
+902 Birchfield Avenue,Address,Address,0.86,Address
+975 Willow Creek Road,Address,Address,0.87,Address
+mildred_watson@mail.org,Email,Email,0.96,Email
+135 Birchmont Drive,Address,Address,0.88,Address
+(123) 456-7890,Phone Number,Phone Number,0.91,Phone Number
+3782-822463-10005,Credit Card,Credit Card,0.98,None
+01-2345682,Tax ID,Tax ID,0.84,Tax ID
+ann_hughes@mail.org,Email,Email,0.96,Email
+3530-1113-3330-0003,Credit Card,Credit Card,0.98,Credit Card
+555-1234,Phone Number,None,0.67,Phone Number
+contact_us@,Email,None,0.6,None
+frances_ross@mail.com,Email,Email,0.96,Email
+678-90-1237,SSN,SSN,0.98,SSN
+89-0123456,Tax ID,Tax ID,0.84,Tax ID
+579 Cedarview Drive,Address,Address,0.88,Address
+012-34-5681,SSN,SSN,0.98,SSN
+246 Willowfield Court,Address,Address,0.86,Address
+ashley.scott@service.com,Email,Email,0.97,Email
+567-89-0124,SSN,SSN,0.97,SSN
+sandra.king@mail.org,Email,Email,0.96,Email
+access@company,Email,None,0.62,Email
+568 Cedarmont Drive,Address,Address,0.88,Address
+4917-6100-0000-0001,Credit Card,Credit Card,0.98,Credit Card
++880 2 1234 5678,Phone Number,Phone Number,0.76,Phone Number
+Elizabeth Taylor,Name,Name,0.9,Name
+456-78-9012,SSN,SSN,0.98,SSN
+betty.perez@service.net,Email,Email,0.97,Email
+cynthia_walker@email.com,Email,Email,0.96,Email
+status@,Email,None,0.59,None
+901-23-4571,SSN,SSN,0.97,SSN
+feedback@,Email,None,0.62,None
+864 Birchwood Avenue,Address,Address,0.86,Address
+4532-1234-5678-9012,Credit Card,Credit Card,0.99,Credit Card
+judy_long@domain.com,Email,Email,0.97,Email
+456-78-9017,SSN,SSN,0.98,SSN
+4917-6100-0000-0002,Credit Card,Credit Card,0.99,Credit Card
+713 Willowridge Lane,Address,Address,0.87,Address
+beverly_price@email.net,Email,Email,0.96,Email
+468 Willowmont Court,Address,Address,0.86,Address
+90-1234567,Tax ID,Tax ID,0.85,Tax ID
+567-89-0128,SSN,SSN,0.97,SSN
+5555-4444-3333-1114,Credit Card,Credit Card,0.98,Credit Card
+helen.walker@email.com,Email,Email,0.96,Email
+680 Ashridge Avenue,Address,Address,0.88,Address
+theresa_ward@service.net,Email,Email,0.97,Email
+567-89-0125,SSN,SSN,0.97,SSN
+456-78-9016,SSN,SSN,0.98,SSN
+713 Cedarmont Lane,Address,Address,0.87,Address
+5555-4444-3333-1113,Credit Card,Credit Card,0.99,Credit Card
+824 Oakridge Court,Address,Address,0.88,Address
+890-12-3460,SSN,SSN,0.98,SSN
+Dennis Murphy,Name,Name,0.91,Name
+5558901234,Phone Number,Phone Number,0.87,Phone Number
+support_team@,Email,None,0.58,None
+robert.taylor@service.net,Email,Email,0.97,Email
+5425-2334-3010-9904,Credit Card,Credit Card,0.98,Credit Card
+(555) 890-1234,Phone Number,Phone Number,0.92,Phone Number
+951 Pinewood Court,Address,Address,0.87,Address
+6331-1019-9999-0017,Credit Card,Credit Card,0.99,Credit Card
++234 1 456 7890,Phone Number,Phone Number,0.78,Phone Number
+Kevin Harris,Name,Name,0.91,Name
+reports@company,Email,None,0.62,None
+5557890123,Phone Number,Phone Number,0.86,Phone Number
+555-6789,Phone Number,None,0.67,Phone Number
+dev_user,None,None,0.51,None
+johndoe@,Email,None,0.65,None
+Joe Howard,Name,Name,0.92,Name
+pki@,Email,None,0.61,None
+678-90-1235,SSN,SSN,0.98,SSN
+5559012345,Phone Number,Phone Number,0.86,Phone Number
+it_support@,Email,None,0.59,None
+Nathan Bell,Name,Name,0.9,Name
+78-9012348,Tax ID,Tax ID,0.86,Tax ID
+certificates@company,Email,None,0.62,Email
+824 Cedarbrook Lane,Address,Address,0.87,Address
+234-56-7802,SSN,SSN,0.98,SSN
+235 Willowbrook Court,Address,Address,0.88,Address
+inquiries@,Email,None,0.59,None
+678-90-1236,SSN,SSN,0.98,SSN
+123-45-6780,SSN,SSN,0.97,SSN
+kathryn_wood@domain.org,Email,Email,0.97,Email
++880 2 234 5678,Phone Number,Phone Number,0.78,Phone Number
+901-23-4567,SSN,SSN,0.97,SSN
+791 Elmview Lane,Address,Address,0.88,Address
+Tyler Ward,Name,Name,0.91,Name
+12-3456782,Tax ID,Tax ID,0.86,Tax ID
+357 Birchcrest Drive,Address,Address,0.87,Address
+345-67-8906,SSN,SSN,0.97,SSN
++968 24 234 567,Phone Number,Phone Number,0.79,Phone Number
+378-282-246310-005,Credit Card,Credit Card,0.97,None
+(555) 456-7890,Phone Number,Phone Number,0.92,Phone Number
+Carl Rivera,Name,Name,0.92,Name
+321 Elm Street,Address,Address,0.88,Address
+67-8901238,Tax ID,Tax ID,0.86,Tax ID
+4917-6100-0000-0003,Credit Card,Credit Card,0.99,Credit Card
+654 Maple Drive,Address,Address,0.87,Address
+Ryan Lewis,Name,Name,0.91,Name
+45-6789016,Tax ID,Tax ID,0.84,Tax ID
+object_storage_user,None,None,0.5,None
+filtering@,Email,None,0.6,None
+5556789012,Phone Number,Phone Number,0.87,Phone Number
+netsec@company,Email,None,0.61,Email
+vpn_admin,None,None,0.5,None
+5555-5555-5555-4444,Credit Card,Credit Card,0.99,Credit Card
+Timothy Nguyen,Name,Name,0.9,Name
+5555678901,Phone Number,Phone Number,0.86,Phone Number
+Matthew Anderson,Name,Name,0.91,Name
++49 30 12345678,Phone Number,Phone Number,0.8,Phone Number
+4111-1111-1111-1111,Credit Card,Credit Card,0.98,Credit Card
++973 1 345 678,Phone Number,Phone Number,0.77,Phone Number
+Russell Phillips,Name,Name,0.9,Name
+mike.wilson@domain.org,Email,Email,0.97,Email
+test_admin,None,None,0.52,None
+90-1234570,Tax ID,Tax ID,0.85,Tax ID
+123 Main St,Address,Address,0.88,Address
+Jason Reed,Name,Name,0.9,Name
+3714-496353-98435,Credit Card,Credit Card,0.98,None
+555-123-4567,Phone Number,Phone Number,0.95,Phone Number
+stateful_firewall_user,None,None,0.49,None
+555-9876,Phone Number,None,0.64,Phone Number
+1234567890,Phone Number,SSN,0.71,None
+network@,Email,None,0.58,None
+David Williams,Name,Name,0.91,Name
+123-45-6783,SSN,SSN,0.97,SSN
+12-3456780,Tax ID,Tax ID,0.84,Tax ID
+555-7890,Phone Number,None,0.64,Phone Number
+mary.martinez@email.com,Email,Email,0.96,Email
+storage_user,None,None,0.49,None
+123456,Phone Number,None,0.62,None
+-5244,Phone Number,Phone Number,0.93,None
+backup_user,None,None,0.51,None
+6331-1019-9999-0019,Credit Card,Credit Card,0.99,Credit Card
++27 11 123 4567,Phone Number,Phone Number,0.79,Phone Number
+Eric Campbell,Name,Name,0.9,Name
++61 2 1234 5678,Phone Number,Phone Number,0.77,Phone Number
+78-9012350,Tax ID,Tax ID,0.85,Tax ID
+Sarah Johnson,Name,Name,0.9,Name
+Stephanie Hall,Name,Name,0.92,Name
+demo_account,None,None,0.5,None
+753 Ash Avenue,Address,Address,0.87,Address
+357 Maplewood Drive,Address,Address,0.88,Address
+platform@,Email,None,0.61,None
+345-67-8902,SSN,SSN,0.97,SSN
+555.123.4567,Phone Number,Phone Number,0.89,Phone Number
+admin_team@,Email,None,0.6,None
+admin_user,None,None,0.51,None
+Billy Brooks,Name,Name,0.92,Name
+dns_admin,None,None,0.49,None
+468 Elmwood Ridge,Address,Address,0.87,Address
+perimeter@company,Email,None,0.59,None
+netops@,Email,None,0.6,None
+5425-2334-3010-9905,Credit Card,Credit Card,0.99,Credit Card
+159 Elmwood Lane,Address,Address,0.86,Address
+56-7890124,Tax ID,Tax ID,0.85,Tax ID
+backup_admin,None,None,0.48,None
+Daniel Rodriguez,Name,Name,0.92,Name
+890-12-3456,SSN,SSN,0.98,SSN
+zone_admin,None,None,0.5,None
+db_admin,None,None,0.48,None
+proxy_admin,None,None,0.51,None
+Henry Butler,Name,Name,0.92,Name
+Mark Collins,Name,Name,0.9,Name
+doris_cooper@mail.com,Email,Email,0.96,Email
+01-2345680,Tax ID,Tax ID,0.85,Tax ID
+system_admin,None,None,0.5,None
+5105-1051-0510-5104,Credit Card,Credit Card,0.99,Credit Card
+infrastructure@company,Email,None,0.59,Email
+norma_coleman@service.net,Email,Email,0.97,Email
+357 Oakfield Drive,Address,Address,0.87,Address
+5555-4444-3333-1112,Credit Card,Credit Card,0.98,Credit Card
+78-9012349,Tax ID,Tax ID,0.84,Tax ID
+34-5678902,Tax ID,Tax ID,0.86,Tax ID
+5555-4444-3333-1111,Credit Card,Credit Card,0.98,Credit Card
+791 Cedar Heights Road,Address,Address,0.86,Address
+12-3456789,Tax ID,Tax ID,0.85,Tax ID
+4485-3647-3952-7352,Credit Card,Credit Card,0.99,Credit Card
+Ralph Morris,Name,Name,0.92,Name
+345-67-8904,SSN,SSN,0.97,SSN
+3530-1113-3330-0000,Credit Card,Credit Card,0.99,Credit Card
+jump@,Email,None,0.6,None
+help@support,Email,None,0.61,None
++63 2 345 6789,Phone Number,Phone Number,0.77,Phone Number
+123-456-7890,Phone Number,Phone Number,0.93,Phone Number
+6331-1019-9999-0016,Credit Card,Credit Card,0.99,Credit Card
+ssl_vpn_admin,None,None,0.49,None
+martha_kelly@service.com,Email,Email,0.97,Email
+34-5678901,Tax ID,Tax ID,0.86,Tax ID
+235 Birchwood Ridge,Address,Address,0.87,Address
+555-8901,Phone Number,None,0.65,Phone Number
+890-12-3457,SSN,SSN,0.98,SSN
+78-9012346,Tax ID,Tax ID,0.84,Tax ID
+67-8901239,Tax ID,Tax ID,0.84,Tax ID
+janice_torres@email.com,Email,Email,0.96,Email
+4012-8888-8888-1881,Credit Card,Credit Card,0.98,Credit Card
+90-1234568,Tax ID,Tax ID,0.86,Tax ID
++63 2 234 5678,Phone Number,Phone Number,0.79,Phone Number
++971 4 345 6789,Phone Number,Phone Number,0.79,Phone Number
+67-8901234,Tax ID,Tax ID,0.85,Tax ID
+789-01-2347,SSN,SSN,0.97,SSN
+maintenance@,Email,None,0.62,None
++256 41 123 4567,Phone Number,Phone Number,0.79,Phone Number
+824 Willowmere Road,Address,Address,0.88,Address
+rules@company,Email,None,0.58,Email
+56-7890125,Tax ID,Tax ID,0.86,Tax ID
++92 21 234 5678,Phone Number,Phone Number,0.77,Phone Number
+235 Elmfield Court,Address,Address,0.87,Address
+alerts@,Email,None,0.58,None
+security@company,Email,None,0.61,Email
+Pamela Green,Name,Name,0.91,Name
+Philip Henderson,Name,Name,0.9,Name
+susan.lopez@domain.org,Email,Email,0.97,Email
+135 Ashmont Court,Address,Address,0.86,Address
+ruth.roberts@service.net,Email,Email,0.97,Email
+switch_admin,None,None,0.52,None
+certificate_authority_user,None,None,0.51,None
+cloudteam@,Email,None,0.62,None

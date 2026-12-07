@@ -1,0 +1,10 @@
+# Personal notes, not part of the submission
+notes_for_me/
+
+# The assignment and job description documents (Cyera's files)
+Data_Operations_Analyst_Technical_Assessment_Cyera.pdf
+dataOpsAnalyst.pdf
+
+# Temporary files
+.ipynb_checkpoints/
+__pycache__/
