@@ -4,15 +4,17 @@ Error analysis and improvement of a PII classification prompt.
 
 ## Where to find each part
 
-Nothing needs to be run to read the work. Open these files in this order:
+Nothing needs to be run to read the work. The four required items:
 
-| What the assignment asked for | File |
+| Required item | Where |
 |---|---|
-| Summary for stakeholders (Part 3) | `SUMMARY.md` (one page) |
-| Analysis of the errors (Part 1) | `notebooks/01_error_analysis.ipynb` |
-| Improved prompt and proof that it works (Part 2) | `notebooks/02_prompt_evaluation.ipynb` |
-| The improved prompt itself | `prompts/improved_prompt.txt` (the original is `sample_prompt.txt`) |
-| How to run, assumptions, use of AI | this file |
+| **1. Your analysis** (code, metrics, visualizations, insights) | `notebooks/01_error_analysis.ipynb`: errors of the current system (Part 1)<br>`notebooks/02_prompt_evaluation.ipynb`: evaluation of the new prompt (Part 2) |
+| **2. Improved prompt**: the rewritten version | `prompts/improved_prompt.txt` (the original is `sample_prompt.txt`) |
+| **2. Improved prompt**: evidence that it works better | `notebooks/02_prompt_evaluation.ipynb`: before/after on dev and test, precision and recall, manual review. Short version below in "Results in short" |
+| **3. Summary document** (findings, recommendations, validation) | `SUMMARY.md` (one page) |
+| **4. README** (how to run, assumptions) | this file: "How to run" and "Assumptions" below. Use of AI is at the end |
+
+Suggested reading order: `SUMMARY.md`, then notebook 01, then notebook 02.
 
 GitHub shows the notebooks with all their outputs and charts, so they can be read without running them.
 
