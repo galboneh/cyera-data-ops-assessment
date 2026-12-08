@@ -24,7 +24,7 @@
 
 I don't know which model produced the original results, so I ran both the old and the new prompt myself on the same model (`gpt-4.1-mini`), on all 569 unique texts:
 
-| | Old prompt | New prompt + rules |
+| | Old prompt (re-run on gpt-4.1-mini) | New prompt + rules |
 |---|---|---|
 | Errors | 37 | **3** (all are label issues) |
 | Email precision | 0.81 | **1.00** |
