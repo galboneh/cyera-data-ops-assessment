@@ -33,7 +33,7 @@ I don't know which model produced the original results, so I ran both the old an
 
 ## Recommendations
 
-1. **Adopt the new prompt together with the code rules, after checking them on real data** (see below). The prompt handles meaning, and the rules handle digit counts and formats.
+1. **Adopt the new prompt together with the code rules, after checking them on real data.** The prompt handles meaning, and the rules handle digit counts and formats.
 2. **Fix the labels and write labelling guidelines** for the unclear cases: short phone numbers, 10-digit numbers, SSNs that start with 9 (real SSNs never do), and card numbers that fail Luhn.
 3. **Send low-confidence PII answers to review.** Set the threshold on real data, not on this file, since the scores here look generated.
 4. **Extend the rules for real data:** a Luhn check for cards, real SSN rules (no 000, 666 or 9xx), and per-country phone formats (for example, Israeli numbers have 9 digits).
