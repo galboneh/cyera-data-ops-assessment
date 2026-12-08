@@ -22,7 +22,7 @@ GitHub shows the notebooks with all their outputs and charts, so they can be rea
 
 I don't know which model produced the original results in `classification_results.csv`. So to compare the prompts fairly, I ran **both** the old and the new prompt myself, on the same model (`gpt-4.1-mini`) and on all 569 unique texts. The only thing that changes between the two runs is the prompt. (The old prompt's results here differ from the original file, most likely because the model is different; see notebook 02, section 7.)
 
-| | Old prompt | New prompt | New prompt + code rules |
+| | Old prompt (re-run on gpt-4.1-mini) | New prompt | New prompt + code rules |
 |---|---|---|---|
 | Errors (out of 569) | 37 | 7 | **3** (all are label issues) |
 | Email precision | 0.81 | 1.00 | **1.00** |
