@@ -42,7 +42,7 @@ I don't know which model produced the original results, so I ran both the old an
 ## How I would validate the improvements
 
 1. **A hard test set** of new examples that are not in this file: numbers without dashes, other countries' formats, values inside sentences, and names of companies and places.
-2. **A labelled sample of real production data**, since this file is synthetic, short and US-only.
+2. **A labelled sample of real production data**, since this file is synthetic and short, and apart from phone numbers with a `+` country code it has only US formats.
 3. **Precision and recall per category, not only accuracy.** Accuracy hid the Email problem behind good results in other categories.
 4. **Re-run the same evaluation on every prompt or model change, on the same model**, and check that no category gets worse.
 

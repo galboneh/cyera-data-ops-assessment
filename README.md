@@ -78,7 +78,7 @@ py src/run_prompts.py prompts/improved_prompt.txt data/test.csv results/test_new
 
 ## Assumptions
 
-**Main assumption:** the new prompt and the code rules are built from the formats in this file: US formats, values with dashes, and short texts with nothing around them. They are not guaranteed to work on other data, such as Israeli phone numbers, other countries' tax IDs, numbers without dashes, or values inside sentences. Supporting new data would mean checking its formats, extending the prompt and rules, and evaluating again.
+**Main assumption:** the new prompt and the code rules are built from the formats in this file: US formats (phone numbers from other countries appear only with a `+` country code), values with dashes, and short texts with nothing around them. They are not guaranteed to work on other data, such as local phone numbers from other countries written without a `+` (for example an Israeli `03-1234567`), other countries' tax IDs, numbers without dashes, or values inside sentences. Supporting new data would mean checking its formats, extending the prompt and rules, and evaluating again.
 
 1. **The labels are the ground truth** for all the metrics. Labels I think are wrong (`98-7654321`, `1234567890`, `-5244`) are reported separately and not changed.
 2. **Phone numbers:** a number without a `+` country code is a US number, and a complete one has 10 digits. 7-digit numbers like `555-1234` are None, because that is how the data is labelled.
