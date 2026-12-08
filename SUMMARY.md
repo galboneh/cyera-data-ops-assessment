@@ -20,7 +20,7 @@
 ## What I changed, and the result
 
 - **A new prompt** with clear rules for what makes each value complete, a definition of None, and examples of near-misses.
-- **4 simple code rules** after the model, for what models do badly: counting digits and reading dash positions (for example, 3-2-4 digits = SSN, 10 digits = Phone Number).
+- **4 simple code rules after the model.** On the dev set, the new prompt still made 4 real errors, and all of them were about counting digits or reading dash positions (for example, `123-456-7890` has 10 digits but was called SSN). Code does this reliably, so the rules check the format after the model (3-2-4 digits = SSN, 10 digits = Phone Number).
 
 I don't know which model produced the original results, so I ran both the old and the new prompt myself on the same model (`gpt-4.1-mini`), on all 569 unique texts:
 
